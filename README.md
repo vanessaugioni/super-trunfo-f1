@@ -1,50 +1,58 @@
-# Welcome to your Expo app 👋
+# 🏎️ Super Trunfo F1
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Projeto desenvolvido para a disciplina de **Soluções Mobile** do Centro Universitário SATC.
 
-## Get started
+---
 
-1. Install dependencies
+## 📱 Sobre o projeto
 
-   ```bash
-   npm install
-   ```
+Aplicativo desenvolvido em **React Native** que simula cartas no estilo *Super Trunfo*, exibindo informações de pilotos de Fórmula 1.
 
-2. Start the app
+Cada carta apresenta:
 
-   ```bash
-   npx expo start
-   ```
+- Nome do piloto  
+- Descrição  
+- Equipe  
+- País  
+- Número de estrelas ⭐  
+- Imagem  
 
-In the output, you'll find options to open the app in a
+---
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 🚀 Tecnologias utilizadas
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+- React Native  
+- Expo  
+- JavaScript  
+- StyleSheet  
 
-## Get a fresh project
+---
 
-When you're ready, run:
+## ▶️ Como executar o projeto
 
-```bash
-npm run reset-project
-```
+1. Instalar as dependências: npm install
+2. Rodar o projeto: npm start
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
 
-## Learn more
+---
 
-To learn more about developing your project with Expo, look at the following resources:
+## 📲 Visualização
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+- Utilize o aplicativo **Expo Go** para escanear o QR Code  
+ou  
+- Pressione `w` para abrir no navegador  
 
-## Join the community
+---
 
-Join our community of developers creating universal apps.
+## 🎯 Objetivo
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- Praticar componentes básicos do React Native  
+- Utilizar dados estáticos em JavaScript  
+- Aplicar estilização com StyleSheet  
+
+---
+
+## 👨‍🏫 Professor
+
+Thyerri Mezzari  
+
